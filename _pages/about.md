@@ -20,7 +20,7 @@ My current research interests can be summarized as "Few for Many", mainly includ
 Selected Publications
 ------
 
-**Journal Paper**
+**Journal Article**
 1. [[TEVC'25]](https://ieeexplore.ieee.org/document/11268464) **Yilu Liu**, Xi Lin, Liang Zhao, and Qingfu Zhang, “Few for many: Towards efficient and flexible many-objective optimization,” *IEEE Transactions on Evolutionary Computation (IF: 15.9, 2026).* [(Code)](https://github.com/Faceblossom/Few-for-Many)
 2. [[TEVC'25]](https://ieeexplore.ieee.org/document/10999065) **Yilu Liu**, Xi Lin, and Qingfu Zhang, “Leader-follower disagreement minimization in social networks,” *IEEE Transactions on Evolutionary Computation (IF: 15.9, 2026).*
 3. [[TEVC'24]](https://ieeexplore.ieee.org/abstract/document/10606097) **Yilu Liu**, Qingfu Zhang, and Zhenkun Wang, “Community opinion maximization in social networks,” *IEEE Transactions on Evolutionary Computation (IF: 15.9, 2026).*
