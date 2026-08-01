@@ -13,9 +13,9 @@ redirect_from:
 
 <p>My current research interests can be summarized as "Few for Many", i.e., using limited resources to collaboratively addressing a large number of similar demands, mainly including:</p>
 <ul>
-  <li><strong>Multi-Objective Optimization</strong>: Finding few solutions to optimize many objectives.</li>
-  <li><strong>Computational Social Science</strong>: Finding few social members to serve many others.</li>
-  <li><strong>Automated Algorithm Design</strong>: Designing few algorithms to solve many problem instances.</li>
+  <li><strong>Multi-Objective Optimization</strong>: Find few solutions to optimize many objectives.</li>
+  <li><strong>Computational Social Science</strong>: Find few social members to serve many others.</li>
+  <li><strong>Automated Algorithm Design</strong>: Design few algorithms to solve many problem instances.</li>
 </ul>
 
 <h2>Selected Publications</h2>
