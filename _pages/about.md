@@ -7,7 +7,7 @@ redirect_from:
 - /about.html
 ---
 
-<p>I am currently a third-year Ph.D. student at Department of Computer Science, City University of Hong Kong (CityUHK), where I am very fortunate to be advised by <a href="https://www.cs.cityu.edu.hk/~qzhan7/index.html">Prof. ZHANG Qingfu</a>.</p>
+<p>I am currently a Final-year Ph.D. student at Department of Computer Science, City University of Hong Kong (CityUHK), where I am very fortunate to be advised by <a href="https://www.cs.cityu.edu.hk/~qzhan7/index.html">Prof. ZHANG Qingfu</a>.</p>
 
 <p>Before joining CityUHK, I received my B.Eng and M.Eng degrees from School of Artificial Intelligence, Xidian University, in 2020 and 2023, respectively. During this period, I was advised by <a href="https://faculty.xidian.edu.cn/LJ22/zh_CN/index/339621/list/">Prof. LIU Jing</a> and spent seven delightful years in Xi'an and Guangzhou.</p>
 
