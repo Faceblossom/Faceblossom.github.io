@@ -42,6 +42,7 @@ redirect_from:
 
 <h3>Ph.D. Stage</h3>
 <ul>
+  <li><strong><a href="https://scholars.cityu.edu.hk/en/prizes/the-college-of-computing-student-outstanding-service-awards-2">The College of Computing Student Outstanding Service Awards</a></strong>, City University of Hong Kong, 2026. <br>(One of the 3 recipients selected among 525 Ph.D. students in college of computing)</li>
   <li><strong><a href="https://scholars.cityu.edu.hk/en/prizes/research-tuition-scholarship-2402">Research Tuition Scholarship</a></strong>, City University of Hong Kong, 2026. <br>(One of the 15 recipients selected among 355 Ph.D. students in computer science)</li>
   <li><strong><a href="https://scholars.cityu.edu.hk/en/prizes/research-tuition-scholarship-2206">Research Tuition Scholarship</a></strong>, City University of Hong Kong, 2025. <br>(One of the 24 recipients selected among 351 Ph.D. students in computer science)</li>
   <li><strong><a href="https://2024.ieeewcci.org/program/awards">Best Student Paper Award</a></strong>, IEEE Congress on Evolutionary Computation, 2024. <br>(The sole one selected among 343 accepted papers)</li>
@@ -67,12 +68,14 @@ redirect_from:
   <li><a href="https://www.sciencedirect.com/journal/swarm-and-evolutionary-computation">Swarm and Evolutionary Computation</a></li>
   <li><a href="https://www.sciencedirect.com/journal/knowledge-based-systems">Knowledge-Based Systems</a></li>
   <li><a href="https://www.sciencedirect.com/journal/engineering-applications-of-artificial-intelligence">Engineering Applications of Artificial Intelligence</a></li>
+  <li><a href="https://iclr.cc">International Conference on Learning Representations</a></li>
+  <li><a href="https://www2027.thewebconf.org">The ACM Web Conference</a></li>
 </ul>
 
 <h3>Teaching Assistant</h3>
 <ul>
-  <li><strong>Tutorial Teacher</strong>, <a href="https://www.cityu.edu.hk/catalogue/ug/202425/course/CS4335.htm">CS4335 - Design and Analysis of Algorithms</a>, Fall'24 &amp; Fall'25.</li>
-  <li><strong>Assignment Evaluator</strong>, <br><a href="https://www.cityu.edu.hk/catalogue/ug/202425/course/CS4335.htm">CS4335 - Design and Analysis of Algorithms</a>, Fall'23; <br><a href="https://www.cityu.edu.hk/catalogue/pg/202526/course/cs6491.htm">CS6491 - Topics in Optimization and its Applications in Computer Science</a>, Spring'25 &amp; Spring'26; <br><a href="https://www.cityu.edu.hk/catalogue/ug/202425/course/CS2468.htm">CS2468 - Data Structures and Data Management</a>, Spring'24.</li>
+  <li><strong>Tutorial Teacher</strong>, <a href="https://www.cityu.edu.hk/catalogue/ug/202425/course/CS4335.htm">CS4335 - Design and Analysis of Algorithms</a>, Fall'24-26.</li>
+  <li><strong>Assignment Evaluator</strong>, <a href="https://www.cityu.edu.hk/catalogue/pg/202526/course/cs6491.htm">CS6491 - Topics in Optimization and its Applications in Computer Science</a>, Spring'25-26.</li>
 </ul>
 
 <h3>Residence Management</h3>
