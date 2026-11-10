@@ -60,7 +60,7 @@ redirect_from:
   <li><strong>Outstanding Student</strong>, Xidian University, 2018. (Top 5%)</li>
 </ul>
 
-<h2>Services</h2>
+<h2>Selected Services</h2>
 
 <h3>Reviewer</h3>
 <ul>
@@ -72,10 +72,10 @@ redirect_from:
   <li><a href="https://www2027.thewebconf.org">The ACM Web Conference</a></li>
 </ul>
 
-<h3>Teaching Assistant</h3>
+<h3>Teaching</h3>
 <ul>
   <li><strong>Tutorial Teacher</strong>, <a href="https://www.cityu.edu.hk/catalogue/ug/202425/course/CS4335.htm">CS4335 - Design and Analysis of Algorithms</a>, Fall'24-26.</li>
-  <li><strong>Assignment Evaluator</strong>, <a href="https://www.cityu.edu.hk/catalogue/pg/202526/course/cs6491.htm">CS6491 - Topics in Optimization and its Applications in Computer Science</a>, Spring'25-26.</li>
+  <li><strong>Teaching Assistant Coordinator</strong>, <a href="https://www.cityu.edu.hk/catalogue/pg/202526/course/cs6491.htm">CS6491 - Topics in Optimization and its Applications in Computer Science</a>, Spring'25-26.</li>
 </ul>
 
 <h3>Residence Management</h3>
