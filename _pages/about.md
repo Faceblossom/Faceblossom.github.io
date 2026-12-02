@@ -38,7 +38,6 @@ redirect_from:
 
 <h2>Selected Awards</h2>
 
-<h3>Ph.D. Stage</h3>
 <ul>
   <li><strong><a href="https://scholars.cityu.edu.hk/en/prizes/the-college-of-computing-student-outstanding-service-awards-2">Student Outstanding Service Awards</a></strong>, College of Computing, CityUHK, 2026. (3/525)</li>
   <li><strong><a href="https://scholars.cityu.edu.hk/en/prizes/research-tuition-scholarship-2402">Research Tuition Scholarship</a></strong>, Department of Computer Science, CityUHK, 2026. (15/355)</li>
@@ -46,16 +45,9 @@ redirect_from:
   <li><strong><a href="https://2024.ieeewcci.org/program/awards">Best Student Paper Award</a></strong>, IEEE Congress on Evolutionary Computation, 2024. (1/343)</li>
 </ul>
 
-<h3>M.Eng. Stage</h3>
 <ul>
   <li><strong>National Scholarship</strong>, XDU, 2022. (Top 1%)</li>
   <li><strong>Social Scholarship</strong>, XDU, 2022. (Top 1%)</li>
-</ul>
-
-<h3>B.Eng. Stage</h3>
-<ul>
-  <li><strong>Provincial First Prize</strong>, China Undergraduate Mathematical Contest in Modeling, 2018.</li>
-  <li><strong>Outstanding Student</strong>, XDU, 2018. (Top 5%)</li>
 </ul>
 
 <h2>Selected Services</h2>
