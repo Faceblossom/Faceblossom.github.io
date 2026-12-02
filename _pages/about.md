@@ -7,7 +7,7 @@ redirect_from:
 - /about.html
 ---
 
-<p>I am currently a final-year Ph.D. candidate at Department of Computer Science, City University of Hong Kong (CityUHK), where I am very fortunate to be advised by <a href="https://www.cs.cityu.edu.hk/~qzhan7/index.html">Prof. ZHANG Qingfu (Chair Professor, IEEE Fellow)</a>.</p>
+<p>I am currently a final-year Ph.D. candidate at Department of Computer Science, College of Computing, City University of Hong Kong (CityUHK), where I am very fortunate to be advised by <a href="https://www.cs.cityu.edu.hk/~qzhan7/index.html">Prof. ZHANG Qingfu (Chair Professor, IEEE Fellow)</a>.</p>
 
 <p>Before joining CityUHK, I received my B.Eng and M.Eng degrees from School of Artificial Intelligence, Xidian University (XDU), in 2020 and 2023, respectively. During this period, I was advised by <a href="https://faculty.xidian.edu.cn/LJ22/zh_CN/index/339621/list/">Prof. LIU Jing (IEEE Fellow)</a> and spent seven delightful years in Xi'an and Guangzhou.</p>
 
@@ -42,7 +42,7 @@ redirect_from:
   <li><strong><a href="https://scholars.cityu.edu.hk/en/prizes/the-college-of-computing-student-outstanding-service-awards-2">Student Outstanding Service Awards</a></strong>, College of Computing, CityUHK, 2026. (3/525)</li>
   <li><strong><a href="https://scholars.cityu.edu.hk/en/prizes/research-tuition-scholarship-2402">Research Tuition Scholarship</a></strong>, Department of Computer Science, CityUHK, 2026. (15/355)</li>
   <li><strong><a href="https://scholars.cityu.edu.hk/en/prizes/research-tuition-scholarship-2206">Research Tuition Scholarship</a></strong>, Department of Computer Science, CityUHK, 2025. (24/351)</li>
-  <li><strong><a href="https://2024.ieeewcci.org/program/awards">Best Student Paper Award</a></strong>, IEEE Congress on Evolutionary Computation, 2024. (1/343)</li>
+  <li><strong><a href="https://2024.ieeewcci.org/program/awards">Best Student Paper</a></strong>, IEEE Congress on Evolutionary Computation, 2024. (1/343)</li>
 </ul>
 
 <ul>
