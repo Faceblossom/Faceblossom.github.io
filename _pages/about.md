@@ -42,7 +42,7 @@ redirect_from:
   <li><strong><a href="https://scholars.cityu.edu.hk/en/prizes/the-college-of-computing-student-outstanding-service-awards-2">Student Outstanding Service Awards</a></strong>, CC, CityUHK, 2026. (3/525)</li>
   <li><strong><a href="https://scholars.cityu.edu.hk/en/prizes/research-tuition-scholarship-2402">Research Tuition Scholarship</a></strong>, CS, CityUHK, 2026. (15/355)</li>
   <li><strong><a href="https://scholars.cityu.edu.hk/en/prizes/research-tuition-scholarship-2206">Research Tuition Scholarship</a></strong>, CS, CityUHK, 2025. (24/351)</li>
-  <li><strong><a href="https://2024.ieeewcci.org/program/awards">Best Student Paper</a></strong>, IEEE CEC, 2024. (1/343)</li>
+  <li><strong><a href="https://2024.ieeewcci.org/program/awards">Best Student Paper Award</a></strong>, IEEE CEC, 2024. (1/343)</li>
 </ul>
 
 <ul>
